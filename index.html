@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asistente Virtual Educativo</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <div class="top-bar">
+        <p><i class="fas fa-map-marker-alt"></i> Guayaquil, Ecuador</p>
+        <div>
+            <a href="tel:0993238486"><i class="fas fa-phone"></i> 0993238486</a> |
+            <a href="mailto:mario.15201@hotmail.com"><i class="fas fa-envelope"></i> mario.15201@hotmail.com</a>
+        </div>
+    </div>
+    
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="acerca_de_nosotros.html">Acerca de nosotros</a></li>
+                <li><a href="nuestra_historia.html">Nuestra Historia</a></li>
+                <li><a href="objetivo.html">Objetivo</a></li>
+                <li><a href="index.html#todas-las-actividades">Todas las Actividades</a></li>
+                <li><a href="pagina_del_juego.html">Jugar</a></li>
+                <li><a href="registro_actividades.html">Registro Actividades</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="content-section text-center">
+            <h1>Bienvenido a un mundo de aprendizaje</h1>
+            <h2 class="proyecto-nombre">Asistente Virtual Educativo</h2>
+            <div class="highlight-box">
+                <p>Nuestra plataforma educativa está diseñada para que los niños de 6 a 8 años descubran el mundo de forma divertida.</p>
+                <button id="main-btn-conoce-mas" class="btn">Conoce más</button>
+            </div>
+        </section>
+
+        <section id="todas-las-actividades" class="content-section">
+            <h2>Todas las Actividades</h2>
+            <div class="actividades-grid">
+                <div class="actividad-card" data-activity="aprender-letras">
+                    <img src="images/aprender-letras.png" alt="Aprender letras">
+                    <h3>Aprender letras</h3>
+                </div>
+                <div class="actividad-card" data-activity="dibujar">
+                    <img src="images/dibujar.png" alt="Dibujar">
+                    <h3>Dibujar</h3>
+                </div>
+                <div class="actividad-card" data-activity="rompecabezas">
+                    <img src="images/rompecabezas.png" alt="Rompecabezas">
+                    <h3>Rompecabezas</h3>
+                </div>
+                <div class="actividad-card" data-activity="juego-de-numeros">
+                    <img src="images/juego-de-numeros.png" alt="Juego de números">
+                    <h3>Juego de números</h3>
+                </div>
+                <div class="actividad-card" data-activity="dias-de-la-semana">
+                    <img src="images/dias-de-la-semana.png" alt="Días de la semana">
+                    <h3>Días de la semana</h3>
+                </div>
+                <div class="actividad-card" data-activity="rutinas-diarias">
+                    <img src="images/rutinas-diarias.png" alt="Rutinas diarias">
+                    <h3>Rutinas diarias</h3>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Asistente Virtual Educativo. Todos los derechos reservados.</p>
+    </footer>
+
+    <div id="modal-conoce-mas" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" data-modal="modal-conoce-mas">&times;</span>
+            <div id="modal-body-conoce-mas"></div>
+        </div>
+    </div>
+
+    <div id="modal-actividad" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" data-modal="modal-actividad">&times;</span>
+            <div id="modal-body-actividad"></div>
+        </div>
+    </div>
+    
+    <script src="js/script.js"></script>
+</body>
+</html>
